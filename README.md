@@ -32,6 +32,8 @@ carte_cinemas.html (Folium)  +  donnees_cinemas.json
 
 Le notebook limite volontairement la collecte à un échantillon : 25 départements, puis 50 villes.
 
+L'exécution conservée a recueilli 146 cinémas dans 49 villes ; 65 ont été géolocalisés et placés sur la carte. Améliorer le géocodage (recherche par adresse, solution de repli) est la principale piste.
+
 ## Lancement
 
 ```bash
